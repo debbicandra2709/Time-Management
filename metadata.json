@@ -1,0 +1,6 @@
+{
+  "name": "Kuadran — Covey Time Management",
+  "description": "Aplikasi manajemen waktu berbasis Matriks Penting & Mendesak 7 Habits Stephen Covey dengan kalender aktivitas, analitik kuadran, dan kontrol akses pengguna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
